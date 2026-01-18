@@ -1,6 +1,7 @@
 #include <stdio.h>
 
 int main(void) {
-  printf("hello world");
+  char x[] = "hello world";
+  printf("%s\n", x);
   return 0;
 }
